@@ -13,6 +13,8 @@ AuraDNS ابزار سبک تغییر DNS در ویندوز است. می‌تون
 
 وضعیت واقعی DNS کارت جدا از پروفایل انتخابی نمایش داده می‌شود. تغییرها فقط روی DNS نسخهٔ IPv4 کارت انتخابی اعمال می‌شوند. عدد ICMP زمان پاسخ پینگ به آدرس DNS اصلی است.
 
+در نسخهٔ ۱.۱.۱، چرخ‌دندهٔ بالای پنجره تنظیمات را باز می‌کند. گزینه‌های ورود به ویندوز، شروع کوچک‌شده و ماندن کنار ساعت از بخش **General** قابل تنظیم‌اند. در **Tools** می‌توانی کش DNS ویندوز را پاک کنی یا با پرس‌وجوی واقعی DNS پروفایل‌ها را مقایسه کنی. پیشنهاد سریع‌ترین پروفایل به‌صورت خودکار اعمال نمی‌شود. **Backup** برای خروجی و ادغام پروفایل‌های دلخواه و **About** برای بررسی آپدیت است.
+
 ## English
 
 AuraDNS is a lightweight DNS changer for Windows. Choose a preset or enter custom IPv4 DNS addresses for the network adapter you want to configure.
@@ -23,3 +25,5 @@ AuraDNS is a lightweight DNS changer for Windows. Choose a preset or enter custo
 4. To clear manually set DNS, select the same adapter and click **Automatic**. AuraDNS shows **Automatic DNS confirmed** after verification.
 
 The current adapter DNS is displayed separately from the selected profile. Changes apply to IPv4 DNS on the selected adapter. The ICMP value shows ping round-trip time to the primary DNS address.
+
+In version 1.1.1, the gear in the title bar opens Settings. **General** controls Windows startup, starting minimized, and staying in the system tray when closing. Use **Tools** to clear the Windows DNS cache or benchmark profiles with real DNS queries. The recommended profile is applied only if you choose it. **Backup** exports and merges custom profiles, and **About** checks for updates.
